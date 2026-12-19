@@ -1,9 +1,14 @@
 // ==UserScript==
 // @name         Royal Road - Not Interested on Search Results
 // @namespace    https://github.com/DrScarab/royalroad-not-interested
-// @version      1.0.0
-// @description  Adds a "Not Interested" button to every result on the Royal Road advanced search page, so you can hide a fiction without opening its page.
+// @version      1.0.1
+// @description  Adds a "Not Interested" button to Royal Road search results so you can hide a fiction without opening it.
 // @author       DrScarab
+// @license      MIT
+// @homepageURL  https://github.com/DrScarab/royalroad-not-interested
+// @supportURL   https://github.com/DrScarab/royalroad-not-interested/issues
+// @updateURL    https://raw.githubusercontent.com/DrScarab/royalroad-not-interested/main/royalroad-not-interested.user.js
+// @downloadURL  https://raw.githubusercontent.com/DrScarab/royalroad-not-interested/main/royalroad-not-interested.user.js
 // @match        https://www.royalroad.com/fictions/search*
 // @icon         https://www.royalroad.com/favicon.ico
 // @noframes
