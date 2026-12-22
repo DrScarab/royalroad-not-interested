@@ -36,4 +36,4 @@ The fiction page hides a fiction via a `POST` to `/fictions/setbookmark/{id}` wi
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
